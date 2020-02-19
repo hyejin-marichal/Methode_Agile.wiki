@@ -54,3 +54,5 @@ Réunion de travail du Product Owner et de la Dev Team consistant à sélectionn
 
 La vélocité est un indicateur utilisé sur des projets gérés à l’aide d’une méthode agile, comme Scrum par exemple. La vélocité agile permet de déterminer l’effort qu’est capable de fournir une équipe de développement pour la réalisation des tâches programmées dans un sprint. Elle est exprimée en nombre de points.
 Mesure du nombre total de points d’EFFORT des User Stories terminées dans un sprint donné.
+
+![](https://blog.myagilepartner.fr/wp-content/uploads/2017/01/Untitled-Diagram.png)
