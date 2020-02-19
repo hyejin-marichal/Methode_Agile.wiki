@@ -7,7 +7,7 @@ Réunion quotidienne de moins de 15 minutes permettant à la Dev Team de se sync
 
 ### Planning Poker
 
-Technique d'estimation collective. Chaque élément du Product Backlog est estimé collectivement en se basant généralement sur l'unité appelée « Story Point ». Cette estimation va notamment aider le Product Owner à prioriser son Product Backlog.
+C'est l’estimation des charges pour la réalisation d’une action ou d’une fonctionnalité. 
 
 ### Product Backlog 
 
@@ -17,7 +17,7 @@ Liste ordonnancée (priorisée) des besoins (généralement formulés sous forme
 Représentant des utilisateurs qui porte la vision du produit que l'on souhaite réaliser dans le cadre du projet. Il est responsable du Product Backlog et en interaction directe avec la Dev team.
 
 ### Release
-Une release est une nouvelle version du produit, livrée aux utilisateurs. Elle est le fruit de plusieurs Sprints.
+Une release est une nouvelle version du produit, livrée aux utilisateurs. C'est une 'livraison' du produit au client.
 
 ### Scrum Master
 Garant du respect du cadre méthodologique Scrum. Il a également un rôle de coach vis à vis de la Dev Team et du Product Owner afin d’aider ces derniers à jouer pleinement leur rôle.
@@ -25,11 +25,7 @@ Garant du respect du cadre méthodologique Scrum. Il a également un rôle de co
 ### Sprint
 Intervalle de temps court (1 mois maximum, souvent appelé itération), pendant lequel la Dev Team va concevoir, réaliser et tester de nouvelles fonctionnalités.
 
-### Sprint Backlog
-각각의 스프린트 목표에 도달하기 위해 필요한 작업목록/
-스프린트 구현 목록은 각각의 스프린트 주기에서 
-개발할 작업 목록을 말합니다. 
-
+### Sprint Backlog 
 Liste des choses à réaliser dans un sprint par l’équipe de développement.
 
 ### Sprint Planning
@@ -40,8 +36,7 @@ Réunion de travail du Product Owner et de la Dev Team consistant à sélectionn
 
 ### Rétrospective
  Réunion de travail de la Scrum Team ayant pour but de tirer les leçons du Sprint échu afin de les mettre au profit des suivants. Cf. Principe concret d’amélioration continue collective.
- 
- retour en équipe sur la façon dont s’est passé les dernier sprint. L’objectif est d’améliorer les méthodes de travail.
+retour en équipe sur la façon dont s’est passé les dernier sprint. L’objectif est d’améliorer les méthodes de travail.
 
 ### User Story
  Technique permettant de formaliser synthétiquement les besoins sans perdre de vue l’essentiel : le besoin concerne QUI, en QUOI il consiste et dans quel BUT.
