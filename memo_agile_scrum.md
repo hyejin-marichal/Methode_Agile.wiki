@@ -48,7 +48,7 @@ Réunion de travail du Product Owner et de la Dev Team consistant à sélectionn
 
 ### Valeur métier
 
- attribut estimé mesurant ce que combien quelque chose (story, feature, produit) apporte aux parties prenantes.
+ Le Product Owner représente l'importance d'une fonctionnalité en lui affectant une valeur entre 0 et 100. .
  
 ### Vélocité
 
